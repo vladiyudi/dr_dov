@@ -1,0 +1,61 @@
+{
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "credentials": "Credentials",
+    "blog": "Blog",
+    "appointment": "Book Appointment"
+  },
+  "hero": {
+    "title": "Modern Dental Care",
+    "subtitle": "Dr. Dov Ber",
+    "description": "Advanced dental treatments with cutting-edge technology and materials",
+    "cta": "Book an Appointment",
+    "location": "Ramat Gan, Israel"
+  },
+  "services": {
+    "title": "Our Services",
+    "description": "State-of-the-art dental treatments"
+  },
+  "testimonials": {
+    "title": "What Our Patients Say",
+    "description": "Trusted by hundreds of satisfied patients"
+  },
+  "about": {
+    "title": "About Dr. Dov Ber",
+    "description": "Dedicated to providing the highest quality dental care"
+  },
+  "credentials": {
+    "title": "Credentials & Certifications",
+    "description": "Professional qualifications and ongoing education"
+  },
+  "blog": {
+    "title": "Dental Health Blog",
+    "description": "Tips, advice, and the latest in dental care",
+    "readMore": "Read More",
+    "backToBlog": "Back to Blog"
+  },
+  "appointment": {
+    "title": "Book an Appointment",
+    "description": "Choose your preferred date and time",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "date": "Preferred Date",
+      "time": "Preferred Time",
+      "reason": "Reason for Visit",
+      "submit": "Book Appointment",
+      "submitting": "Booking..."
+    },
+    "success": "Your appointment request has been submitted successfully!",
+    "error": "There was an error submitting your request. Please try again."
+  },
+  "footer": {
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Office Hours",
+    "rights": "All rights reserved"
+  }
+}

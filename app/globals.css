@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Base: Pure white background */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 5%;
+
+    /* Cards: White with subtle silver */
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 5%;
+
+    /* Popover */
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 5%;
+
+    /* Primary: Black for high contrast */
+    --primary: 0 0% 9%;
+    --primary-foreground: 0 0% 98%;
+
+    /* Secondary: Silver gray */
+    --secondary: 0 0% 92%;
+    --secondary-foreground: 0 0% 9%;
+
+    /* Muted: Light silver */
+    --muted: 0 0% 94%;
+    --muted-foreground: 0 0% 45%;
+
+    /* Accent: Medium silver */
+    --accent: 0 0% 90%;
+    --accent-foreground: 0 0% 9%;
+
+    /* Destructive */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* Borders: Metallic silver */
+    --border: 0 0% 89%;
+    --input: 0 0% 89%;
+    --ring: 0 0% 63%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    /* Base: Deep black background */
+    --background: 0 0% 4%;
+    --foreground: 0 0% 96%;
+
+    /* Cards: Slightly lighter black */
+    --card: 0 0% 8%;
+    --card-foreground: 0 0% 96%;
+
+    /* Popover */
+    --popover: 0 0% 8%;
+    --popover-foreground: 0 0% 96%;
+
+    /* Primary: Near white */
+    --primary: 0 0% 96%;
+    --primary-foreground: 0 0% 9%;
+
+    /* Secondary: Dark silver */
+    --secondary: 0 0% 14%;
+    --secondary-foreground: 0 0% 96%;
+
+    /* Muted: Dark gray */
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 60%;
+
+    /* Accent: Medium dark gray */
+    --accent: 0 0% 16%;
+    --accent-foreground: 0 0% 96%;
+
+    /* Destructive */
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* Borders: Dark silver */
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 0 0% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Smooth scroll with offset for sticky header */
+  section[id] {
+    scroll-margin-top: 4rem;
+  }
+
+  /* Rainbow color variables */
+  :root {
+    --color-1: 270 100% 65%;    /* Violet */
+    --color-2: 280 90% 60%;     /* Purple  */
+    --color-3: 330 90% 65%;     /* Pink */
+    --color-4: 0 90% 60%;       /* Red */
+    --color-5: 30 100% 55%;     /* Orange */
+  }
+
+  @keyframes rainbow {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+
+  .animate-rainbow {
+    animation: rainbow 3s ease infinite;
+  }
+
+  @keyframes ripple {
+    to {
+      width: 500px;
+      height: 500px;
+      margin-left: -250px;
+      margin-top: -250px;
+      opacity: 0;
+    }
+  }
+
+  .animate-ripple {
+    animation: ripple 0.6s ease-out;
+  }
+}
